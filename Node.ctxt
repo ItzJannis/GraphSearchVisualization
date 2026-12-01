@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Node
+comment1.params=x_\ y_
+comment1.target=Node(int,\ int)
+comment2.params=
+comment2.target=void\ addNeighbors()
+comment3.params=fill
+comment3.target=void\ show(boolean)
+numComments=4
